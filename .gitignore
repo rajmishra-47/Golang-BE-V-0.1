@@ -1,0 +1,71 @@
+# ----------------------------------------------------------------
+# Go build artifacts
+# ----------------------------------------------------------------
+bin/
+build/
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go coverage and test files
+*.cover
+*.cov
+coverage.txt
+
+# Compiled object files and caches
+*.o
+*.a
+*.gcda
+*.gcno
+*.gcov
+*.prof
+*.pprof
+
+# Go modules and vendor
+vendor/
+go.work
+go.work.sum
+
+# ----------------------------------------------------------------
+# Environment / secrets
+# ----------------------------------------------------------------
+.env
+.env.*
+!env.example
+
+# ----------------------------------------------------------------
+# Logs and temporary files
+# ----------------------------------------------------------------
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+.DS_Store
+
+# ----------------------------------------------------------------
+# IDE/editor-specific
+# ----------------------------------------------------------------
+.vscode/
+.idea/
+*.iml
+
+# ----------------------------------------------------------------
+# OS-generated files
+# ----------------------------------------------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ----------------------------------------------------------------
+# Dependency managers or tools (optional)
+# ----------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
